@@ -124,7 +124,7 @@ Welcome to the CARTOON-WORLD wiki!
 <H3 style>VISIT AGAIN!
 <font color="lime">
 <tr>THANK YOU!<br>
-<th><img src="C:\Users\Sikandra\Desktop\AK.jpg"height="300"width="200">
+<th><img src="![](C:\Users\Sikandra\Desktop\AK.jpg)"height="300"width="200">
 </html>
 </head>
 </BODY>
